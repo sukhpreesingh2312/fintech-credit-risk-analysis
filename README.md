@@ -6,6 +6,8 @@ An analysis of 32,000+ personal loans to find which borrowers are most likely to
 
 📓 **Notebook:** [`credit_risk_analysis.ipynb`](credit_risk_analysis.ipynb)
 
+📄 **Data Findings Report (PDF):** [`report/Data_Findings_Report.pdf`](report/Data_Findings_Report.pdf)
+
 👤 **Author:** Sukhpreet Singh · [LinkedIn](https://www.linkedin.com/in/sukhpreetsingh23/)
 
 ---
@@ -69,6 +71,10 @@ Declining applications with **3 or more flags** turns away 6.6% of applicants, a
 ## Limitations
 
 The data is a public sample, not a real lender's loan book, and it contains some unusually sharp patterns, so thresholds should be validated on company data. The results show associations, not causes. There are no dates, so trends over time cannot be checked.
+
+## Data findings report
+
+The full write-up for business stakeholders follows the IBM report structure: executive summary, introduction, methodology, results, discussion, conclusion and recommendations, and appendix. Read it here: [Data Findings Report (PDF)](report/Data_Findings_Report.pdf).
 
 ## How to run
 
