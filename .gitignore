@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+*.db
+credit_risk_dataset.csv
+.DS_Store
